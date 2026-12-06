@@ -7,13 +7,49 @@
 
     <title>Nadia Lika Saputri | Personal Branding</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image img {
+            display: block;
+            width: 330px;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 160px 160px 20px 20px;
+            box-shadow: 15px 15px 0 #e7d7c5;
+        }
+
+        .photo-fallback {
+            width: 330px;
+            height: 420px;
+            background: #e7d7c5;
+            border-radius: 160px 160px 20px 20px;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 25px;
+            color: #795b48;
+        }
+
+        @media (max-width: 768px) {
+            .hero-image img,
+            .photo-fallback {
+                width: 250px;
+                height: 320px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -33,14 +69,13 @@
         </nav>
     </header>
 
+
     <!-- HOME -->
     <section id="home" class="hero">
 
         <div class="hero-text">
 
-            <p class="welcome">
-                WELCOME TO MY PERSONAL WEBSITE
-            </p>
+            <p class="welcome">WELCOME TO MY PERSONAL WEBSITE</p>
 
             <h1>
                 Hi, I'm <span>Nadia Lika Saputri</span>
@@ -53,30 +88,37 @@
                 mencoba hal baru, dan berani mewujudkan mimpi.
             </p>
 
-            <a href="#about" class="btn">
-                Kenali Saya
-            </a>
+            <a href="#about" class="btn">Kenali Saya</a>
 
         </div>
+
 
         <!-- FOTO PROFIL -->
         <div class="hero-image">
+
             <img
-                src="foto-profil.jpeg"
+                id="profilePhoto"
+                src="./foto-profil.jpeg"
                 alt="Foto Profil Nadia Lika Saputri"
             >
+
+            <div class="photo-fallback" id="photoFallback">
+                <div>
+                    <h2>Foto Nadia</h2>
+                    <p>Silakan upload foto-profil.jpeg ke repository GitHub.</p>
+                </div>
+            </div>
+
         </div>
 
     </section>
+
 
     <!-- ABOUT ME -->
     <section id="about" class="about">
 
         <h2>About Me</h2>
-
-        <p class="subtitle">
-            Get to Know Me Better
-        </p>
+        <p class="subtitle">Get to Know Me Better</p>
 
         <div class="about-content">
 
@@ -109,65 +151,45 @@
 
     </section>
 
+
     <!-- INTEREST -->
     <section id="interest" class="interest">
 
         <h2>My Interests</h2>
-
-        <p class="subtitle">
-            Things I Love and Want to Explore
-        </p>
+        <p class="subtitle">Things I Love and Want to Explore</p>
 
         <div class="interest-container">
 
             <div class="interest-card">
                 <h3>Fashion & Beauty</h3>
-
-                <p>
-                    Menyukai dunia fashion, kecantikan,
-                    dan penampilan yang menarik.
-                </p>
+                <p>Menyukai dunia fashion, kecantikan, dan penampilan yang menarik.</p>
             </div>
 
             <div class="interest-card">
                 <h3>Communication</h3>
-
-                <p>
-                    Tertarik pada public speaking,
-                    menjadi MC, dan moderator.
-                </p>
+                <p>Tertarik pada public speaking, menjadi MC, dan moderator.</p>
             </div>
 
             <div class="interest-card">
                 <h3>Business</h3>
-
-                <p>
-                    Ingin belajar bisnis, kewirausahaan,
-                    dan membangun usaha sendiri.
-                </p>
+                <p>Ingin belajar bisnis, kewirausahaan, dan membangun usaha sendiri.</p>
             </div>
 
             <div class="interest-card">
                 <h3>Personal Growth</h3>
-
-                <p>
-                    Terus belajar, meningkatkan kemampuan,
-                    dan mengembangkan diri.
-                </p>
+                <p>Terus belajar, meningkatkan kemampuan, dan mengembangkan diri.</p>
             </div>
 
         </div>
 
     </section>
 
+
     <!-- JOURNEY -->
     <section id="journey" class="journey">
 
         <h2>My Journey</h2>
-
-        <p class="subtitle">
-            Every Day Is a New Opportunity
-        </p>
+        <p class="subtitle">Every Day Is a New Opportunity</p>
 
         <div class="journey-content">
 
@@ -190,10 +212,7 @@
                 <h3>My Motto</h3>
 
                 <p>
-                    <i>
-                        "Be yourself, keep growing,
-                        and never stop dreaming."
-                    </i>
+                    <i>"Be yourself, keep growing, and never stop dreaming."</i>
                 </p>
 
             </div>
@@ -201,6 +220,7 @@
         </div>
 
     </section>
+
 
     <!-- CONTACT -->
     <section id="contact" class="contact">
@@ -214,30 +234,18 @@
 
         <div class="social-links">
 
-            <!-- INSTAGRAM -->
-            <a
-                href="https://www.instagram.com/girll.nadd?fqnt=MW9pdmZjNWNseTVtMw=="
-                target="_blank"
-                rel="noopener noreferrer"
-            >
+            <a href="https://www.instagram.com/girll.nadd?fqnt=MW9pdmZjNWNseTVtMw=="
+               target="_blank" rel="noopener noreferrer">
                 Instagram
             </a>
 
-            <!-- FACEBOOK -->
-            <a
-                href="https://www.facebook.com/onlyaqi"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
+            <a href="https://www.facebook.com/onlyaqi"
+               target="_blank" rel="noopener noreferrer">
                 Facebook
             </a>
 
-            <!-- TIKTOK -->
-            <a
-                href="https://www.tiktok.com/@18lovely_dya?_r=1&_t=ZS-9BzzfQl74a8"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
+            <a href="https://www.tiktok.com/@18lovely_dya?_r=1&_t=ZS-9BzzfQl74a8"
+               target="_blank" rel="noopener noreferrer">
                 TikTok
             </a>
 
@@ -245,21 +253,26 @@
 
     </section>
 
+
     <!-- FOOTER -->
     <footer>
-
-        <p>
-            © 2026 Nadia Lika Saputri. All Rights Reserved.
-        </p>
-
-        <p>
-            Learn • Grow • Inspire
-        </p>
-
+        <p>© 2026 Nadia Lika Saputri. All Rights Reserved.</p>
+        <p>Learn • Grow • Inspire</p>
     </footer>
 
+
     <!-- JAVASCRIPT -->
-    <script src="script.js"></script>
+    <script src="./script.js"></script>
+
+    <script>
+        const photo = document.getElementById("profilePhoto");
+        const fallback = document.getElementById("photoFallback");
+
+        photo.addEventListener("error", function () {
+            photo.style.display = "none";
+            fallback.style.display = "flex";
+        });
+    </script>
 
 </body>
 </html>
